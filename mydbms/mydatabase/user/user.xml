@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<users> 
+  <user id="1" name="root" password="root"/>  
+  <user id="2" name="lca" password="lca"/>  
+  <user id="3" name="lerry" password="lerry"/>  
+  <user id="4" name="create user zmq;" password="123"/>  
+  <user id="5" name="zmq" password="123"/>  
+  <user id="6" name="qwm" password="234"/>  
+  <user id="7" name="fxy" password="345"/>  
+  <user id="8" name="gq" password="456"/>  
+  <user id="9" name="123" password="234"/>  
+  <user id="10" name="345" password="456"/>  
+  <user id="11" name="567" password="567"/>  
+  <user id="12" name="678" password="678"/>  
+  <user id="13" name="789" password="789"/>  
+  <user id="14" name="qq" password="890"/>  
+  <user id="15" name="000" password="000"/>  
+  <user id="16" name="333" password="333"/>  
+  <user id="17" name="555" password="555"/>  
+  <user id="18" name="666" password="666"/>  
+  <user id="19" name="777" password="777"/>  
+  <user id="20" name="888" password="888"/>
+</users>
